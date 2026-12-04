@@ -14,6 +14,10 @@ Army National Guard veteran. My own web design business, [daniellelemons.com](ht
 
 ## Recent writing
 
+- [Stopping CEO Impersonation Calls: How a Small Office Can Block Phone Scams](https://directech.net/stop-ceo-impersonation-phone-scams-small-office/) (DirecTech Connect)
+- [Impact Alerts: Knowing When an Outage, Recall or Storm Affects Your Business](https://directech.net/impact-alerts-outage-recall-storm-alerts-small-business/) (DirecTech Connect)
+- [Hire an In-House Tech Person or Use a Provider? A Guide for Companies of 10 to 25 Employees](https://medium.com/@daniellelemons/hire-an-in-house-tech-person-or-use-a-provider-a-guide-for-companies-of-10-to-25-employees-9ad1f4e83e39) (Medium)
+- [What Operations Leaders Can Learn From a Help-Desk Ticket List](https://medium.com/@daniellelemons/what-operations-leaders-can-learn-from-a-help-desk-ticket-list-9d02254c3e26) (Medium)
 - [Shared Mailboxes Instead of Shared Logins](https://daniellelemons.com/writing-shared-mailboxes-instead-of-shared-logins)
 - [Surge Protectors and Battery Backups for a Small Office](https://daniellelemons.com/writing-surge-protectors-and-battery-backups-for-small-offices)
 - [Organizing Shared Business Files So Your Team Can Find Them](https://daniellelemons.com/writing-organizing-shared-business-files)
@@ -34,6 +38,7 @@ All articles: [daniellelemons.com](https://daniellelemons.com) · [Writing index
 - [LinkedIn](https://www.linkedin.com/in/daniellelemons)
 - [DirecTech Connect bio](https://directech.net/danielle-lemons/)
 - [Bluesky](https://bsky.app/profile/daniellelemons.com)
+- [YouTube: short videos on small business technology](https://www.youtube.com/channel/UCyrebS2oYU86nHEijEp3sTA)
 - [Guide: Business Internet and Backup Connections](https://danielle-lemons.github.io/guide-business-internet-and-backup.html)
 
-Contact: danielle@directech.net · 615-861-9042
+Contact: danielle@directech.net · 866-832-7117 ext. 2104
