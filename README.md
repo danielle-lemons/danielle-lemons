@@ -8,6 +8,9 @@ Army National Guard veteran. My own web design business, [daniellelemons.com](ht
 
 ## In the press
 
+- **SmarterMSP, December 1, 2026:** [Holiday cybersecurity for MSPs: Don't let attackers work the holidays](https://smartermsp.com/holiday-cybersecurity-for-msps-dont-let-attackers-work-the-holidays/). "Put a name next to each step, and make sure the people covering that week know they're the names."
+- **IT Brew, November 18, 2026:** [How one telecom company handled phone phishing and a CEO faker](https://www.itbrew.com/stories/how-one-telecom-company-handled-phone-phishing-and-a-ceo-faker)
+- **The Independent (via Yahoo News), November 17, 2026:** [First Microsoft, then airplanes, now the banks. How worried should you be over rash of systems going down?](https://www.yahoo.com/news/us/articles/first-microsoft-then-airplanes-now-011804398.html). "Concerned enough to plan, not to panic."
 - **Small Biz Leader, November 9, 2026:** [How Small Businesses Keep Running When the Owner Is Away](https://smallbizleader.com/qa/how-small-businesses-keep-running-when-the-owner-is-away/). "Could the newest person on the team follow it in their first week? If not, the business still depends on whoever has it in their head."
 - **Stonebridge Herald, November 2026:** [Cloud-Based Collaboration Platforms: 46 Experts Share Top Setup Tips](https://stonebridgeherald.com/article/cloud-based-collaboration-platforms/). "Plan the transition around the people, not just the platform."
 - Expert source profile: [Qwoted](https://app.qwoted.com/sources/danielle-lemons)
